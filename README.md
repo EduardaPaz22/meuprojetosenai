@@ -1,0 +1,2 @@
+# meuprojetosenai
+projeto10
